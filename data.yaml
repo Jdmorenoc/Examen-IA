@@ -1,0 +1,16 @@
+path: .
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names:
+  - pikachu_model
+  - xbox_controller_model
+
+roboflow:
+  workspace: juan-diego-moreno-contreras
+  project: proyecto_yolo-hiuok
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/juan-diego-moreno-contreras/proyecto_yolo-hiuok/dataset/dataset
